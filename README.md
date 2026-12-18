@@ -1,3 +1,5 @@
+This is my code for calculating marks of 5 students and then calculating the average of marks of subject cp 
+```c
 #include<stdio.h>
 int main(){
     int i,j,n,sum1=0,sum2=0,sum3=0,sum4=0,sum5=0;
